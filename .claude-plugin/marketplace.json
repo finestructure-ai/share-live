@@ -1,0 +1,25 @@
+{
+  "name": "finestructure-share-live",
+  "owner": {
+    "name": "Fine Structure",
+    "url": "https://finestructure.ai"
+  },
+  "plugins": [
+    {
+      "name": "share-live",
+      "source": "./plugins/share-live",
+      "description": "Turn what you just built into a link you can send someone, in about a minute. Publishes to Fine Structure and hands back a real URL. Requires a Fine Structure account, stated up front.",
+      "license": "MIT"
+    },
+    {
+      "name": "ship-live",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/finestructure-ai/humanizer-multilingual.git",
+        "path": "plugins/ship-live"
+      },
+      "description": "Deploy preflight and postflight for any host. Finds what only works on localhost, then proves the deployed URL actually renders.",
+      "license": "MIT"
+    }
+  ]
+}

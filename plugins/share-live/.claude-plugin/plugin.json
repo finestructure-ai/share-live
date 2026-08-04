@@ -1,0 +1,23 @@
+{
+  "name": "share-live",
+  "displayName": "Share Live",
+  "description": "Turn what you just built into a link you can send someone, in about a minute. Publishes to Fine Structure and hands back a real URL. Requires a Fine Structure account, stated up front.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fine Structure",
+    "url": "https://finestructure.ai"
+  },
+  "homepage": "https://github.com/finestructure-ai/share-live",
+  "repository": "https://github.com/finestructure-ai/share-live",
+  "license": "MIT",
+  "keywords": [
+    "publish",
+    "share",
+    "hosting",
+    "deploy",
+    "prototype",
+    "demo",
+    "live-url",
+    "finestructure"
+  ]
+}
