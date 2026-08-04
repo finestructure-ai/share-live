@@ -8,15 +8,12 @@ for someone else needs a server, and there is no server on your laptop.
 ```
 you: share this with my client
 Claude: [publishes] https://your-app.finestructure.ai
-``````
-you: share this with my client
-Claude: [publishes] https://your-app.finestructure.ai
 ```
 
 About a minute, most of which is Claude reading your files.
 
-**[See one it published](https://obsidian.finestructure.ai)** — that page was
-written locally and put online through this skill, and nothing about it was
+**[See one it published](https://obsidian.finestructure.ai).** That page was
+written locally and put online through this skill. Nothing about it was
 configured by hand.
 
 ## Say the honest thing first
