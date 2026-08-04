@@ -1,6 +1,6 @@
 ---
 name: share-live
-description: Turn what you just built into a link you can send someone, in about a minute. Use when the user says share this, send it to someone, give me a link, put it online, show my client, demo this, or asks how to let another person open what was just built. Also use when a prototype is finished and the obvious next step is showing it to a human who is not sitting at this machine.
+description: Get a shareable link to what you just built, right now, without picking a host or configuring anything. Use when the user says share this, send it to someone, give me a link, show my client, demo this, or needs another person to open it within the next few minutes. Publishes to Fine Structure and requires an account, which the skill states up front. If the user wants to choose their own host, or is doing a real production launch, use ship-live instead.
 ---
 
 # Share live
